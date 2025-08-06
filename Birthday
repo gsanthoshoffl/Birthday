@@ -1,0 +1,26 @@
+<!-- Lottie Confetti -->
+<div id="confetti"></div>
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+<lottie-player id="party" src="https://assets2.lottiefiles.com/packages/lf20_0yfsb3a1.json" background="transparent" speed="1" style="width: 100vw; height: 100vh; position:fixed;pointer-events:none;top:0;left:0;z-index:100;" loop autoplay></lottie-player>
+
+<!-- Typewriter Effect (JS inside your script) -->
+<script>
+function typeWriter(txt, elId, i=0) {
+  if(i < txt.length) {
+    document.getElementById(elId).innerHTML += txt.charAt(i);
+    setTimeout(() => typeWriter(txt, elId, i+1), 35);
+  }
+}
+// In your reveal script: typeWriter("Happy birthday, my love!", "loveNoteText")
+</script>
+
+<!-- Custom Theme Toggle Example -->
+<button id="themeToggle" onclick="toggleTheme()">Switch Theme</button>
+<script>
+function toggleTheme(){
+  document.body.classList.toggle('twilight');
+}
+</script>
+<style>
+.twilight { background: linear-gradient(135deg,#1a2456,#6d4b8d 70%); color:#ffddf2;}
+</style>
